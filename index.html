@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Retrouvez les auteurs, les œuvres originales et les licences des vidéos de Thaumiel.">
+<title>Sources et crédits · Thaumiel</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalogue.js"></script>
+<script defer src="navigation.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#catalogue" aria-label="Thaumiel, retour au catalogue"><svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M1 3H39V10H1ZM6 14H34L29 21H24V36L16 31V21H11Z"/></svg>THAUMIEL</a>
+<a class="out" href="https://www.youtube.com/@Thaumiel_scp" target="_blank" rel="noopener">Chaîne YouTube <span>↗</span></a>
+</div></header>
+<main class="wrap">
+<noscript>Active JavaScript pour parcourir les fiches de crédits.</noscript>
+<section id="home">
+<div class="hero">
+<div><div class="eyebrow"><i></i> Archives de la chaîne</div>
+<h1>Sources <em>&amp;</em> crédits</h1>
+<p>Retrouve les œuvres, les artistes et les licences de chaque vidéo.</p></div>
+<svg class="files" viewBox="0 0 360 170" aria-hidden="true">
+<defs>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#c6c3b9"/></pattern>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><path d="M0 0V5" stroke="#252827" stroke-width="1.5"/></pattern>
+<g id="folder" stroke="#1b2122" stroke-width="1.5" stroke-linejoin="round"><path d="M0 38L94 1L110 6L142 -6L196 12L202 21L111 59L0 49Z" fill="#cbc9bd"/><path d="M0 38L111 49L202 11V21L111 59L0 49Z" fill="#faf8ef"/><path d="M0 38L111 49V59L0 49Z" fill="url(#hatch)"/><path d="M0 38L95 0L111 5L143 -8L192 4L202 11L111 49Z" fill="currentColor"/><path d="M116 53L197 19M112 55L198 21" stroke-width=".65"/></g>
+</defs>
+<path d="M0 0H360V170H0Z" fill="url(#grid)"/>
+<path d="M86 134L208 153L320 107L212 88Z" fill="url(#hatch)"/>
+<use href="#folder" x="85" y="87" color="#dedcd0"/><use href="#folder" x="77" y="72" color="#f0eee3"/>
+<use href="#folder" x="79" y="56" color="#dbd7c8"/><use href="#folder" x="72" y="41" color="#fa5037"/>
+<path d="M103 75L154 55L207 62L157 82Z" fill="#fffdf3" stroke="#252827"/>
+<path d="M120 73L154 60M130 75L165 61M139 76L159 68" stroke="#252827" stroke-width="2"/>
+<path d="M16 28H34M25 19V37M316 141H334M325 132V150" stroke="#252827" stroke-width="1.2"/>
+</svg>
+</div>
+<div class="tools">
+<label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input id="search" type="search" aria-label="Rechercher une vidéo, un SCP ou un auteur" placeholder="Titre, numéro de SCP, artiste…" autocomplete="off"></label>
+<div id="tabs" role="group" aria-label="Format"></div>
+</div>
+<div class="meta"><span id="count" role="status"></span><select id="sort" aria-label="Trier par"><option value="recent">Plus récentes</option><option value="old">Plus anciennes</option><option value="az">Titre de A à Z</option></select></div>
+<div id="list"></div>
+</section>
+<article id="detail" hidden></article>
+</main>
+<footer class="wrap"><span>THAUMIEL / Archives vidéo</span><a href="#haut" id="top">Haut de page ↑</a></footer>
+</body></html>
